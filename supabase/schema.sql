@@ -405,7 +405,7 @@ declare
   labels constant text[][] := array[
     ['groom', '신랑 정보'], ['bride', '신부 정보'], ['hostOrder', '이름 순서'], ['datetime', '예식 일시'],
     ['venue', '예식장·오시는 길'], ['greeting', '인사말'], ['cover', '표지'], ['gallery', '갤러리 사진'],
-    ['accounts', '계좌'], ['bgm', '배경음악'], ['share', '공유 설정'], ['theme', '디자인']
+    ['accounts', '계좌'], ['wreathNotice', '안내 문구'], ['bgm', '배경음악'], ['share', '공유 설정'], ['theme', '디자인']
   ];
   item text[];
   label text;

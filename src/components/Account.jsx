@@ -64,6 +64,11 @@ function AccountGroup({ label, side, items }) {
 export default function Account() {
   const wedding = useWedding()
   const { accounts } = wedding
+  // 화환 사양 같은 안내 문구. 줄마다 나눠 보여주고, 비어 있으면 보이지 않는다.
+  const noticeLines = (wedding.wreathNotice ?? '')
+    .split('\n')
+    .map((line) => line.trim())
+    .filter(Boolean)
 
   return (
     <Section id="account" eyebrow="Account" title="마음 전하실 곳" soft>
@@ -81,6 +86,15 @@ export default function Account() {
           <AccountGroup key={side} label={`${label}측 계좌번호`} side={side} items={accounts[side]} />
         ))}
       </Reveal>
+      {noticeLines.length > 0 && (
+        <Reveal>
+          <p className="account__notice">
+            {noticeLines.map((line) => (
+              <span key={line}>{line}</span>
+            ))}
+          </p>
+        </Reveal>
+      )}
     </Section>
   )
 }

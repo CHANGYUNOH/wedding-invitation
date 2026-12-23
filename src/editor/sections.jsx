@@ -478,6 +478,15 @@ export function AccountSection({ draft, set, done }) {
         )
       })}
       <p className="ed-field__hint">계좌번호를 비워둔 줄은 청첩장에 나오지 않아요.</p>
+      <Field label="안내 문구" hint="계좌 안내 아래에 작게 보여요. 화환을 받지 않는다는 안내 등에 써요. 비워두면 보이지 않아요.">
+        <TextArea
+          label="안내 문구"
+          rows={2}
+          value={draft.wreathNotice ?? ''}
+          onChange={(v) => set('wreathNotice', v)}
+          placeholder={'화환은 정중히 사양합니다.\n축하해 주시는 마음만 감사히 받겠습니다.'}
+        />
+      </Field>
     </Section>
   )
 }

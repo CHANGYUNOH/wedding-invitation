@@ -66,6 +66,7 @@ export function blankDraft(base) {
     cover: { caption: 'WE ARE GETTING MARRIED' },
     greeting: { title: '초대합니다', message: GREETING_TEMPLATES[0] },
     accounts: { groom: accountRows('신랑'), bride: accountRows('신부') },
+    wreathNotice: '', // 계좌 안내 아래의 안내 문구 (화환 사양 등). 비우면 보이지 않는다.
     // bgm: 음악 경로(기본 제공 곡·직접 적은 경로) 또는 'upload'(첨부한 파일), '' 이면 음악 없음
     bgm: base.bgm,
     bgmFile: null, // 첨부한 음악 { id, name, ext, duration }
@@ -147,6 +148,7 @@ export function fillBlanks(draft, base) {
       groom: list(draft.accounts.groom, base.accounts.groom, hasNumber),
       bride: list(draft.accounts.bride, base.accounts.bride, hasNumber),
     },
+    wreathNotice: text(draft.wreathNotice, base.wreathNotice),
     share: { ...draft.share, ...fields(draft.share, base.share, ['image', 'siteUrl']) },
   }
   return { draft: filled ? next : draft, filled }

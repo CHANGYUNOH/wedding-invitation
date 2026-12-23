@@ -93,3 +93,26 @@
   background: #fee500;
   color: #191919;
 }
+
+/* 계좌 안내 아래의 안내 문구 (화환 사양 등) */
+.account__notice {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 28px;
+  padding: 18px 16px;
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius);
+  background: var(--color-accent-soft);
+  font-family: var(--font-serif);
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--color-accent-strong);
+}
+
+/* 첫 줄(핵심 안내)은 크고 진하게 */
+.account__notice span:first-child {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-text);
+}

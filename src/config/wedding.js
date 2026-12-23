@@ -98,6 +98,9 @@ export const wedding = {
     bride: [{ role: '신부', name: '이서연', bank: '하나은행', number: '000-000000-00000', kakaopay: '' }],
   },
 
+  // 계좌 안내 아래에 보이는 안내 문구. 줄을 바꾸려면 \n 을 넣고, 비워두면 보이지 않습니다.
+  wreathNotice: '화환은 정중히 사양합니다.\n축하해 주시는 마음만 감사히 받겠습니다.',
+
   // 배경음악: 기본 제공 곡('audio/presets/canon.mp3', 'audio/presets/ode-to-joy.mp3', 'audio/presets/music-box.mp3', 'audio/presets/warm-piano.mp3')이나
   // public/audio/ 에 넣은 파일의 경로를 적어주세요. 비워두면 음악 버튼이 숨겨집니다.
   bgm: 'audio/bgm.mp3',
